@@ -1,0 +1,49 @@
+body {
+    font-family: "Roboto Condensed", sans-serif;
+    text-align: center;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+}
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border: 10px solid black;
+    border-radius: 20%;
+    margin-bottom: 1.75rem;
+}
+
+.line1 {
+    margin-right: 1rem;
+}
+
+.line2 {
+    margin-left: 1rem;
+}
+
+.color1 {
+    background-color: rgb(255, 251, 32);
+}
+
+.color2 {
+    background-color: cornflowerblue;
+}
+
+.color3 {
+    background-color: rgb(247, 46, 86);
+}
+
+.color4 {
+    background-color: rgb(0, 255, 145);
+}
+
+.flash{
+    background-color: white;
+}
+
+.user-flash {
+    background-color: rgb(13, 235, 13);
+}

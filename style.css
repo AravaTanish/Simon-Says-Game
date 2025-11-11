@@ -1,49 +1,63 @@
 body {
-    font-family: "Roboto Condensed", sans-serif;
-    text-align: center;
+  font-family: "Roboto Condensed", sans-serif;
+  text-align: center;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 2rem;
+}
+
+header h1 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
 }
 
 .btn-container {
-    display: flex;
-    justify-content: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.line {
+  display: flex;
+  gap: 1rem;
 }
 
 .btn {
-    height: 200px;
-    width: 200px;
-    border: 10px solid black;
-    border-radius: 20%;
-    margin-bottom: 1.75rem;
+  height: 150px;
+  width: 150px;
+  border: 8px solid #333;
+  border-radius: 20%;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
-.line1 {
-    margin-right: 1rem;
-}
-
-.line2 {
-    margin-left: 1rem;
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
 }
 
 .color1 {
-    background-color: rgb(255, 251, 32);
+  background-color: #fffb20;
 }
-
 .color2 {
-    background-color: cornflowerblue;
+  background-color: cornflowerblue;
 }
-
 .color3 {
-    background-color: rgb(247, 46, 86);
+  background-color: #f72e56;
 }
-
 .color4 {
-    background-color: rgb(0, 255, 145);
+  background-color: #00ff91;
 }
 
-.flash{
-    background-color: white;
+.flash {
+  background-color: white !important;
 }
-
 .user-flash {
-    background-color: rgb(13, 235, 13);
+  background-color: #0deb0d !important;
+}
+
+.game-over {
+  background-color: #ff4c4c !important;
 }
